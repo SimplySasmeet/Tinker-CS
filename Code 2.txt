@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Educational Website - Practical 2</title>
+<style>
+  body{font-family:Arial, sans-serif; margin:20px; line-height:1.6; background:#f9f9f9;}
+  h1{color:#1d4e89;}
+  h2{color:#1d4e89; border-bottom:2px solid #1d4e89; padding-bottom:5px;}
+  nav{background:#1d4e89; padding:10px;}
+  nav a{color:#fff; margin-right:20px; text-decoration:none; font-weight:bold;}
+  nav a:hover{text-decoration:underline;}
+  section{background:#fff; padding:15px 20px; margin:20px 0; border-radius:6px; box-shadow:0 0 5px rgba(0,0,0,0.1);}
+  img{border:2px solid #ccc; border-radius:6px;}
+  button{padding:8px 16px; background:#f2a41d; border:none; border-radius:4px; cursor:pointer; font-weight:bold;}
+</style>
+</head>
+<body>
+
+<h1>ST.Michael Secondary School</h1>
+
+<!-- Navigation using the <nav> element -->
+<nav>
+  <a href="#home">Home</a>
+  <a href="#courses">Courses</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<!-- Section: Home -->
+<section id="home">
+  <h2>Home</h2>
+
+  <!-- Simple hyperlink with target="_blank" -->
+  <p><a href="https://www.stmichaelsmaihar.in/" target="_blank" title="Visit Google">Visit Google (opens in new tab)</a></p>
+
+  <!-- Hyperlink opening in same tab -->
+  <p><a href="https://www.wikipedia.org" target="_self">Visit Wikipedia (same tab)</a></p>
+</section>
+
+<!-- Section: Courses -->
+<section id="courses">
+  <h2>Courses</h2>
+  <p>CLasses 1 to 10</p>
+
+  <!-- Image with width, height, title, and alt attributes -->
+  <img src="website.jpg" alt="Course Illustration" width="300" height="200" title="Our Courses">
+
+  <!-- Link to a downloadable file -->
+  <p><a href="https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf" download>Download Course Brochure</a></p>
+
+  <!-- Button that acts as a link -->
+  <p><a href="https://www.example.com/"><button>Explore All Courses</button></a></p>
+</section>
+
+<!-- Section: Gallery -->
+<section id="gallery">
+  <h2>Gallery</h2>
+
+  <!-- Image that itself is a hyperlink -->
+  <a href="https://picsum.photos/seed/campus/800/600" target="_blank" title="Click to view full size">
+    <img src="about_img.png" alt="Campus Photo" width="300" height="200">
+    <img src="slider7.jpg" alt="Course Illustration" width="300" height="200 >
+  </a>
+</section>
+
+<!-- Section: Contact -->
+<section id="contact">
+  <h2>Contact Us</h2>
+
+  <!-- Email link -->
+  <p><a href="stmichaelsmaihar@gmail.com">Send us an Email</a></p>
+
+  <!-- Phone number link -->
+  <p><a href="tel:+911234567890">Call Now: +91 12345 67890</a></p>
+</section>
+
+</body>
+</html>
